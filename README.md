@@ -1,2 +1,0 @@
-# daiyu.github.io
-gg
